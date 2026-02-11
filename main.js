@@ -3,6 +3,7 @@ const POKE_URL = 'https://pokeapi.co/api/v2/pokemon?limit=15';
 const BERRY_URL = 'https://pokeapi.co/api/v2/berry?limit=15';
 
 // LISTADO DE POKÉMON
+//función asíncrona, no detendrá la ejecución del resto de tu código mientras espera una respuesta
 async function fetchPokemonList() {
     backToList();
     const container = document.getElementById('main-container');
