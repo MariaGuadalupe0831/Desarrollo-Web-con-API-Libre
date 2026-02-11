@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéApi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pokémon</h1>
+        <p>Consumo de múltiples endpoints con PokéAPI</p>
+        <nav>
+            <button class="nav-btn" onclick="fetchPokemonList()">Ver Pokémon</button>
+            <button class="nav-btn" onclick="fetchBerriesList()">Ver Bayas</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="main-container" class="grid-container">
+            <p>Selecciona una categoría para comenzar...</p>
+        </section>
+
+        <section id="details-view" class="detail-card" style="display: none;">
+            <button class="back-btn" onclick="backToList()">← Volver al listado</button>
+            <div id="details-content"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Maria Guadalupe - TSU Desarrollo de Software</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
